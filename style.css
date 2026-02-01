@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #00e6e6;
+}
+
+.btn {
+    padding: 8px 18px;
+    border: 1px solid #00e6e6;
+    border-radius: 20px;
+}
+
+/* Hero */
+.hero {
+    padding: 120px 60px;
+    max-width: 900px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #00e6e6;
+}
+
+.hero p {
+    margin-top: 25px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Pages */
+.page {
+    padding: 100px 60px;
+}
+
+.page h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+/* ACTIVE NAV */
+.active{
+    color:#00ffff;
+}
+
+/* HIRE BUTTON */
+.hire-btn{
+    margin-top:30px;
+    padding:14px 30px;
+    font-size:16px;
+    background:#00ffff;
+    color:#000;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.hire-btn:hover{
+    background:white;
+}
+.contact-big{
+    padding:120px 60px;
+}
+
+.contact-big h1{
+    font-size:60px;
+    margin-bottom:40px;
+}
+
+.contact-big h2{
+    font-size:32px;
+    margin-top:30px;
+    color:#00ffff;
+}
+
+.contact-big p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.tagline{
+    margin-top:40px;
+    font-size:20px;
+    opacity:0.85;
+}
+/* PREMIUM PROJECTS */
+.projects-premium{
+    padding:120px 60px;
+}
+
+.projects-premium h1{
+    font-size:60px;
+    margin-bottom:50px;
+}
+
+.project-cards{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:40px;
+    width:320px;
+    backdrop-filter: blur(10px);
+    transition:0.4s;
+}
+
+.card h2{
+    font-size:26px;
+    margin-bottom:20px;
+    color:#00ffff;
+}
+
+.card p{
+    font-size:18px;
+    line-height:1.6;
+    opacity:0.9;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,0.15);
+}
